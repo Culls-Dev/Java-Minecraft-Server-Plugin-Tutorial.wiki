@@ -16,7 +16,7 @@ You can skip to #Installing Maven section if you have Homebrew, Java, and other 
 Open your terminal and run the following command:
 `mvn -v`
 
-** It should show you:**
+
 `Apache Maven 3.9.11 (cf0109cc29...)
 Maven home: /opt/homebrew/Cellar/maven/3.9.11/libexec
 Java version: 17.0.8, vendor: Homebrew, runtime: /opt/homebrew/Cellar/openjdk@17/17.0.8/libexec/openjdk.jdk/Contents/Home
