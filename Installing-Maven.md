@@ -2,7 +2,7 @@
 It super simple! We will go over the multiple steps together!
 
 ## MacOS
-You can skip to installing Maven section if you have Homebrew, Java, and other requirements done!
+You can skip to #Installing Maven section if you have Homebrew, Java, and other requirements done!
 
 **Requirements**
 - Java
