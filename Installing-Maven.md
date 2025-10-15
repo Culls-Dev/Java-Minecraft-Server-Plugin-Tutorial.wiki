@@ -75,4 +75,4 @@ To verify it, we run:
 
 **And Congrats on setting Maven up!**
 
-*Some of the tutorial is found [Here](https://www.baeldung.com/install-maven-on-windows-linux-mac)
+Some of the tutorial is found [Here](https://www.baeldung.com/install-maven-on-windows-linux-mac)
